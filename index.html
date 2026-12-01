@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sextante — Agencia de IA</title>
+<meta name="description" content="Sextante, agencia de inteligencia artificial: agentes, captación, automatización, contenido, datos y webs a medida.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident agency, dark night-sky. IDEA: a sextant reading the horizon. PICTURE: animated sextant arc. COLOUR+TYPE: Señal palette, Unbounded + Inter. LAYOUT: full-width bands. */
+*{box-sizing:border-box}html{scroll-padding-top:80px;color-scheme:dark}body{margin:0;background:#07080B}
+.p0{--bg:#07080B;--acc:#C8F25A;--acc2:#6B4FE0;--light:#F4F3EE}.p1{--bg:#061522;--acc:#2DD4BF;--acc2:#FF6B4A;--light:#F1E6D2}.p2{--bg:#111318;--acc:#D98E4F;--acc2:#5B6472;--light:#F5F0E6}
+.p3{--bg:#0A1F44;--acc:#5B9BFF;--acc2:#FFB020;--light:#EEF3FF}.p4{--bg:#121212;--acc:#FF5A1F;--acc2:#8A8F98;--light:#FAFAFA}.p5{--bg:#0B1F17;--acc:#7CF5C1;--acc2:#B9A6FF;--light:#EFEDE6}
+.rt{--bg2:color-mix(in srgb,var(--light) 5%,var(--bg));--bg3:color-mix(in srgb,var(--light) 9%,var(--bg));--line:color-mix(in srgb,var(--light) 13%,var(--bg));--tx2:color-mix(in srgb,var(--light) 72%,var(--bg));--tx3:color-mix(in srgb,var(--light) 58%,var(--bg));background:var(--bg);color:var(--light)}.rt a{color:var(--acc)}
+@keyframes up{from{opacity:0;transform:translateY(32px)}to{opacity:1;transform:none}}@keyframes mq{to{transform:translateX(-50%)}}@keyframes sweep{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-38deg)}}@keyframes tw{50%{opacity:.35;transform:scale(.7)}}@keyframes dash{to{stroke-dashoffset:-24}}
+@keyframes lead{0%{left:2%}22%,30%{left:27%}48%,56%{left:52%}74%,100%{left:77%}}@keyframes b1{0%,8%{opacity:0;transform:translateY(8px)}14%,90%{opacity:1;transform:none}100%{opacity:0}}@keyframes b2{0%,40%{opacity:0;transform:translateY(8px)}48%,90%{opacity:1;transform:none}100%{opacity:0}}@keyframes ty{0%,14%,46%,100%{opacity:0}18%,42%{opacity:1}}
+@keyframes hop{0%{left:4%}100%{left:94%}}@keyframes sh{to{background-position:-200% 0}}@keyframes heat{50%{opacity:.25;transform:scale(.8)}}@keyframes route{0%{left:0%}100%{left:100%}}
+.in,.rv{animation:up 1s cubic-bezier(.2,.7,.2,1) both}@supports (animation-timeline:view()){.rv{animation-timeline:view();animation-range:entry 0% cover 25%}}
+.mq{display:flex;width:max-content;animation:mq 30s linear infinite}.sweep{transform-box:view-box;transform-origin:60px 340px;animation:sweep 7s ease-in-out infinite}.tw{transform-box:fill-box;transform-origin:center;animation:tw 2.6s ease-in-out infinite}.flow{animation:dash 1.4s linear infinite}
+.lead{animation:lead 6s cubic-bezier(.6,0,.3,1) infinite}.b1{animation:b1 6s ease infinite}.b2{animation:b2 6s ease infinite}.ty{animation:ty 6s ease infinite}.hop{animation:hop 3s linear infinite}.heat{animation:heat 3s ease-in-out infinite}.route{animation:route 6s ease-in-out infinite}
+.sk{background:linear-gradient(90deg,var(--line) 0%,var(--bg3) 50%,var(--line) 100%);background-size:200% 100%;animation:sh 1.8s linear infinite}.ol{color:transparent;-webkit-text-stroke:1.5px var(--tx3)}
+.wd{position:absolute;left:0;top:0;opacity:0;transform:translateY(40%);transition:opacity .5s,transform .5s cubic-bezier(.2,.7,.2,1)}.wd.on{opacity:1;transform:none}
+.tile{transition:transform .35s,border-color .35s}.tile:hover{transform:translateY(-6px);border-color:var(--tx3)}.btn{transition:transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px color-mix(in srgb,var(--acc) 30%,transparent)}
+.fld{width:100%;box-sizing:border-box;min-height:48px;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--light);font:inherit;font-size:15px}.fld:focus{outline:2px solid var(--acc);outline-offset:1px}
+.qa{transition:background .2s}.qa:hover{background:var(--bg3)}.qa:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.demo{position:fixed;right:16px;bottom:16px;z-index:50;width:min(300px,calc(100vw - 32px));background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:18px;padding:14px;box-shadow:0 20px 50px rgba(0,0,0,.45);font-size:13px;color:var(--light)}
+.demo h2{margin:0;font:600 13px Inter,sans-serif;display:flex;justify-content:space-between;align-items:center;gap:8px}.demo .tag{font:500 10px "JetBrains Mono",monospace;letter-spacing:.1em;padding:3px 8px;border-radius:999px;background:var(--acc);color:var(--bg)}
+.demo .lbl{margin:12px 0 6px;font:500 11px "JetBrains Mono",monospace;letter-spacing:.08em;color:var(--tx3)}.demo .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.demo button{min-height:44px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--light);font:500 12px Inter,sans-serif;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:6px}
+.demo button[aria-pressed=true]{border-color:var(--light);background:var(--bg3)}.demo button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}.demo .dots{display:flex}.demo .dots i{width:12px;height:12px;border-radius:50%;margin-left:-3px;border:1px solid rgba(255,255,255,.25)}
+.demo .x{min-height:32px;width:32px;padding:0;font-size:16px}.demo.min .body{display:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.fq summary{list-style:none;min-height:64px;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 12px;font-size:18px;font-weight:600;cursor:pointer}.fq summary::-webkit-details-marker{display:none}.sg{flex:0 0 auto;font-family:"JetBrains Mono",monospace;font-size:22px;color:var(--acc)}.fq[open] .sg{transform:rotate(45deg)}
+#ok[hidden]{display:none!important}@media(max-width:600px){nav .navl a:not(.btn){display:none}}
+</style>
+</head>
+<body>
+<div class="rt p0" id="root" style="position: relative; font-family: Inter, system-ui, sans-serif; min-height: 100vh; overflow-x: clip">
+<div id="spot" style="position: fixed; inset: 0; pointer-events: none; z-index: 0" aria-hidden="true"></div>
+<div style="position: absolute; inset: 0; pointer-events: none; background-image: linear-gradient(var(--bg2) 1px, transparent 1px), linear-gradient(90deg, var(--bg2) 1px, transparent 1px); background-size: 64px 64px" aria-hidden="true"></div>
+
+<div style="position: relative; z-index: 1">
+<nav style="position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 78%, transparent); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--line)">
+<div class="in" style="max-width: 1280px; margin: 0 auto; padding: 14px 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center">
+<a href="#inicio" aria-label="Sextante, inicio" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--light)">
+<svg width="34" height="34" viewBox="0 0 100 100" aria-hidden="true"><path class="lg" d="M14 86 L74 86 A60 60 0 0 0 44 34.04 Z" fill="none" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" style="stroke: var(--acc)"></path><circle class="lgs" cx="58" cy="11" r="9" style="fill: var(--light)"></circle></svg>
+<span style="display: flex; flex-direction: column; line-height: 1"><span style="font-family: Unbounded, sans-serif; font-weight: 800; font-size: 18px; letter-spacing: 0.03em">SEXTANTE</span><span style="margin-top: 4px; font-family: 'JetBrains Mono', monospace; font-size: 9px; letter-spacing: 0.3em; color: var(--acc)">AGENCIA DE IA</span></span>
+</a>
+<div class="navl" style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center; font-size: 14px; font-weight: 500">
+<a href="#servicios" style="color: var(--tx2); text-decoration: none">Servicios</a>
+<a href="#sectores" style="color: var(--tx2); text-decoration: none">Sectores</a>
+<a href="#rumbo" style="color: var(--tx2); text-decoration: none">Cómo trabajamos</a>
+<a href="#faq" style="color: var(--tx2); text-decoration: none">Preguntas</a>
+<a class="btn" href="#contacto" style="color: var(--bg); background: var(--acc); padding: 12px 18px; border-radius: 999px; text-decoration: none; font-weight: 600">Pide tu propuesta</a>
+</div>
+</div>
+</nav>
+
+<header id="inicio" style="max-width: 1280px; margin: 0 auto; padding: 96px 32px 72px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 999 1 560px; min-width: 0">
+<p class="in" style="margin: 0 0 24px; display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--tx2); animation-delay: .1s"><span style="width: 8px; height: 8px; border-radius: 50%; background: var(--acc)"></span>AGENCIA DE INTELIGENCIA ARTIFICIAL</p>
+<h1 style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 800; font-size: clamp(44px, 7vw, 108px); line-height: 0.98; letter-spacing: -0.03em">
+<span class="in" style="display: block; animation-delay: .2s">Mide.</span>
+<span class="in" style="display: block; animation-delay: .32s">Orienta.</span>
+<span class="in" style="display: block; color: var(--acc); animation-delay: .44s">Avanza.</span>
+</h1>
+<p class="in" style="margin: 32px 0 0; max-width: 580px; font-size: 20px; line-height: 1.55; color: var(--tx2); animation-delay: .56s">Diseñamos y construimos soluciones de IA a medida para
+<span style="position: relative; display: inline-block; min-width: 10em; height: 1.2em; vertical-align: bottom"><span class="wd on" style="color: var(--light); font-weight: 600; white-space: nowrap">clubes deportivos.</span><span class="wd" style="color: var(--light); font-weight: 600; white-space: nowrap">marcas.</span><span class="wd" style="color: var(--light); font-weight: 600; white-space: nowrap">negocios locales.</span><span class="wd" style="color: var(--light); font-weight: 600; white-space: nowrap">equipos comerciales.</span></span>
+</p>
+<p class="in" style="margin: 8px 0 0; max-width: 580px; font-size: 17px; line-height: 1.55; color: var(--tx3); animation-delay: .62s">Agentes que atienden, automatizaciones que trabajan solas y datos que te dicen hacia dónde ir.</p>
+<div class="in" style="margin-top: 36px; display: flex; flex-wrap: wrap; gap: 12px; animation-delay: .7s">
+<a class="btn" href="#contacto" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; background: var(--acc); color: var(--bg); border-radius: 999px; font-weight: 600; text-decoration: none">Quiero una propuesta</a>
+<a class="btn" href="#servicios" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; border: 1px solid var(--line); color: var(--light); border-radius: 999px; font-weight: 600; text-decoration: none">Ver servicios</a>
+</div>
+</div>
+<div class="in" style="flex: 1 1 420px; max-width: 520px; animation-delay: .3s">
+<svg viewBox="0 0 400 400" style="width: 100%; height: auto; display: block; overflow: visible" aria-hidden="true">
+<path d="M60 340 L340 340 A280 280 0 0 0 200 97.5 Z" fill="none" stroke-width="2" style="stroke: var(--line)"></path>
+<path d="M340 340 A280 280 0 0 0 200 97.5" fill="none" stroke-width="10" stroke-linecap="round" style="stroke: var(--acc)"></path>
+<g stroke-width="2" style="stroke: var(--tx3)"><line x1="330.7" y1="292.2" x2="318.8" y2="294.6"></line><line x1="314.2" y1="244.8" x2="303.3" y2="250.1"></line><line x1="287.2" y1="200.2" x2="277.9" y2="207.9"></line><line x1="250.7" y1="160.6" x2="243.4" y2="170.3"></line><line x1="206.9" y1="128.1" x2="201.9" y2="139.3"></line></g>
+<line x1="40" y1="340" x2="380" y2="340" stroke-width="2" style="stroke: var(--tx2)"></line>
+<text x="40" y="368" font-family="JetBrains Mono, monospace" font-size="12" style="fill: var(--tx3)">HORIZONTE · DATOS</text>
+<g class="sweep"><line x1="60" y1="340" x2="300" y2="128" stroke-width="3" stroke-dasharray="6 6" class="flow" style="stroke: var(--light)"></line><circle cx="60" cy="340" r="10" style="fill: var(--light)"></circle></g>
+<circle class="tw" cx="318" cy="60" r="12" style="fill: var(--acc2)"></circle>
+<circle cx="318" cy="60" r="26" fill="none" stroke-width="1.5" style="stroke: var(--acc2); opacity: 0.5"></circle>
+<text x="250" y="30" font-family="JetBrains Mono, monospace" font-size="12" style="fill: var(--tx2)">OBJETIVO</text>
+<text x="200" y="250" font-family="Unbounded, sans-serif" font-weight="800" font-size="30" style="fill: var(--light)">60°</text>
+</svg>
+</div>
+</header>
+
+<div style="border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); overflow: hidden; padding: 22px 0">
+<div class="mq" style="font-family: Unbounded, sans-serif; font-weight: 800; font-size: clamp(36px, 5vw, 72px); letter-spacing: -0.02em; white-space: nowrap">
+<span style="padding: 0 28px">AGENTES IA</span><span style="color: var(--acc)">/</span><span style="padding: 0 28px" class="ol">CAPTACIÓN</span><span style="color: var(--acc)">/</span><span style="padding: 0 28px">AUTOMATIZACIÓN</span><span style="color: var(--acc)">/</span><span style="padding: 0 28px" class="ol">CONTENIDO</span><span style="color: var(--acc)">/</span><span style="padding: 0 28px">DATOS</span><span style="color: var(--acc)">/</span><span style="padding: 0 28px" class="ol">AGENTES IA</span><span style="color: var(--acc)">/</span><span style="padding: 0 28px">CAPTACIÓN</span><span style="color: var(--acc)">/</span><span style="padding: 0 28px" class="ol">AUTOMATIZACIÓN</span><span style="color: var(--acc)">/</span><span style="padding: 0 28px">CONTENIDO</span><span style="color: var(--acc)">/</span><span style="padding: 0 28px" class="ol">DATOS</span><span style="color: var(--acc)">/</span>
+</div>
+</div>
+
+<section id="servicios" style="max-width: 1280px; margin: 0 auto; padding: 96px 32px 48px; scroll-margin-top: 80px">
+<div class="rv" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 40px">
+<h2 style="margin: 0; font-family: Unbounded, sans-serif; font-size: clamp(32px, 4vw, 56px); font-weight: 700; letter-spacing: -0.02em; line-height: 1">Un solo motor.<br><span style="color: var(--tx3)">Muchos destinos.</span></h2>
+<p style="margin: 0; max-width: 440px; font-size: 16px; line-height: 1.6; color: var(--tx2)">La misma base de datos, agentes y automatización, aplicada a tu captación, tu operación, tu contenido o tu análisis.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 16px">
+
+<article class="rv tile" style="background: var(--bg2); border: 1px solid var(--line); border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 18px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--acc)">01 · AGENTES IA</div>
+<div style="height: 150px; border-radius: 12px; background: var(--bg); border: 1px solid var(--line); padding: 14px; box-sizing: border-box; display: flex; flex-direction: column; gap: 8px; justify-content: flex-end" aria-hidden="true">
+<div class="b1" style="align-self: flex-start; max-width: 80%; padding: 8px 12px; border-radius: 12px 12px 12px 4px; background: var(--bg3); font-size: 13px">¿Tenéis hueco el sábado?</div>
+<div class="ty" style="align-self: flex-end; padding: 8px 12px; border-radius: 12px; background: var(--line); font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--tx2)">escribiendo…</div>
+<div class="b2" style="align-self: flex-end; max-width: 80%; padding: 8px 12px; border-radius: 12px 12px 4px 12px; background: var(--acc); color: var(--bg); font-size: 13px">Sí, a las 11:00. ¿Te la reservo?</div>
+</div>
+<h3 style="margin: 0; font-family: Unbounded, sans-serif; font-size: 22px; font-weight: 700; line-height: 1.2">Agentes que atienden 24/7</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--tx2)">Asistentes en WhatsApp, web o Instagram que responden, cualifican y agendan.</p>
+</article>
+
+<article class="rv tile" style="background: var(--bg2); border: 1px solid var(--line); border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 18px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--acc)">02 · CAPTACIÓN Y VENTAS</div>
+<div style="position: relative; height: 150px; border-radius: 12px; background: var(--bg); border: 1px solid var(--line); overflow: hidden" aria-hidden="true">
+<div style="position: absolute; inset: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr))">
+<div style="border-right: 1px dashed var(--line); padding: 10px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--tx3)">NUEVO</div><div style="border-right: 1px dashed var(--line); padding: 10px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--tx3)">CONTACTO</div><div style="border-right: 1px dashed var(--line); padding: 10px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--tx3)">CITA</div><div style="padding: 10px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--acc)">CLIENTE</div>
+</div>
+<div class="lead" style="position: absolute; top: 62px; width: 20%; height: 44px; border-radius: 10px; background: var(--acc2); color: var(--bg); display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 600">Lead</div>
+</div>
+<h3 style="margin: 0; font-family: Unbounded, sans-serif; font-size: 22px; font-weight: 700; line-height: 1.2">Leads que no se enfrían</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--tx2)">Respuesta inmediata, seguimiento automático y citas agendadas para negocios que invierten en publicidad.</p>
+</article>
+
+<article class="rv tile" style="background: var(--bg2); border: 1px solid var(--line); border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 18px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--acc)">03 · AUTOMATIZACIÓN</div>
+<div style="position: relative; height: 150px; border-radius: 12px; background: var(--bg); border: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; padding: 0 14px" aria-hidden="true">
+<div style="position: absolute; left: 14px; right: 14px; top: 50%; height: 1px; background: var(--line)"></div>
+<div class="hop" style="position: absolute; top: calc(50% - 5px); width: 10px; height: 10px; border-radius: 50%; background: var(--acc); box-shadow: 0 0 14px var(--acc)"></div>
+<span style="position: relative; padding: 8px 10px; border-radius: 8px; background: var(--bg3); font-family: 'JetBrains Mono', monospace; font-size: 11px">FORM</span><span style="position: relative; padding: 8px 10px; border-radius: 8px; background: var(--acc2); color: var(--bg); font-family: 'JetBrains Mono', monospace; font-size: 11px">IA</span><span style="position: relative; padding: 8px 10px; border-radius: 8px; background: var(--bg3); font-family: 'JetBrains Mono', monospace; font-size: 11px">CRM</span><span style="position: relative; padding: 8px 10px; border-radius: 8px; background: var(--bg3); font-family: 'JetBrains Mono', monospace; font-size: 11px">WHATSAPP</span>
+</div>
+<h3 style="margin: 0; font-family: Unbounded, sans-serif; font-size: 22px; font-weight: 700; line-height: 1.2">Flujos que trabajan solos</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--tx2)">Conectamos tus herramientas con Make o n8n: avisos, informes y tareas sin trabajo manual.</p>
+</article>
+
+<article class="rv tile" style="background: var(--bg2); border: 1px solid var(--line); border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 18px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--acc)">04 · CONTENIDO CON IA</div>
+<div style="height: 150px; border-radius: 12px; background: var(--bg); border: 1px solid var(--line); display: flex; gap: 10px; padding: 12px; box-sizing: border-box" aria-hidden="true">
+<div class="sk" style="flex: 0 0 96px; border-radius: 8px"></div>
+<div style="flex: 1; display: flex; flex-direction: column; gap: 8px; justify-content: center"><div class="sk" style="height: 12px; border-radius: 6px"></div><div class="sk" style="height: 12px; width: 80%; border-radius: 6px"></div><div class="sk" style="height: 12px; width: 60%; border-radius: 6px"></div><div style="margin-top: 6px; align-self: flex-start; padding: 4px 10px; border-radius: 999px; background: var(--acc); color: var(--bg); font-family: 'JetBrains Mono', monospace; font-size: 10px">PROGRAMADO</div></div>
+</div>
+<h3 style="margin: 0; font-family: Unbounded, sans-serif; font-size: 22px; font-weight: 700; line-height: 1.2">Contenido que se publica solo</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--tx2)">Calendario, textos y publicación programada en redes, con tu tono de marca.</p>
+</article>
+
+<article class="rv tile" style="background: var(--bg2); border: 1px solid var(--line); border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 18px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--acc)">05 · DATOS Y RENDIMIENTO</div>
+<div style="position: relative; height: 150px; border-radius: 12px; background: var(--bg); border: 1px solid var(--line); overflow: hidden" aria-hidden="true">
+<div class="heat" style="position: absolute; left: 55%; top: 14%; width: 90px; height: 90px; border-radius: 50%; background: radial-gradient(circle, color-mix(in srgb, var(--acc) 60%, transparent), transparent 70%)"></div>
+<div class="heat" style="position: absolute; left: 68%; top: 44%; width: 70px; height: 70px; border-radius: 50%; background: radial-gradient(circle, color-mix(in srgb, var(--acc) 50%, transparent), transparent 70%); animation-delay: 1s"></div>
+<div class="heat" style="position: absolute; left: 24%; top: 36%; width: 64px; height: 64px; border-radius: 50%; background: radial-gradient(circle, color-mix(in srgb, var(--acc2) 55%, transparent), transparent 70%); animation-delay: 2s"></div>
+<div style="position: absolute; left: 12px; right: 12px; bottom: 12px; display: flex; align-items: flex-end; gap: 6px; height: 40px"><div style="flex: 1; height: 40%; background: var(--line); border-radius: 3px"></div><div style="flex: 1; height: 70%; background: var(--line); border-radius: 3px"></div><div style="flex: 1; height: 55%; background: var(--line); border-radius: 3px"></div><div style="flex: 1; height: 95%; background: var(--acc); border-radius: 3px"></div><div style="flex: 1; height: 65%; background: var(--line); border-radius: 3px"></div></div>
+</div>
+<h3 style="margin: 0; font-family: Unbounded, sans-serif; font-size: 22px; font-weight: 700; line-height: 1.2">Análisis que se entiende</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--tx2)">Dashboards e informes con IA: de ventas, de marketing o de rendimiento deportivo.</p>
+</article>
+
+<article class="rv tile" style="background: var(--bg2); border: 1px solid var(--line); border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 18px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--acc)">06 · WEBS Y PRODUCTOS</div>
+<div style="height: 150px; border-radius: 12px; background: var(--bg); border: 1px solid var(--line); overflow: hidden; display: flex; flex-direction: column" aria-hidden="true">
+<div style="display: flex; gap: 6px; padding: 10px; border-bottom: 1px solid var(--line)"><span style="width: 8px; height: 8px; border-radius: 50%; background: var(--line)"></span><span style="width: 8px; height: 8px; border-radius: 50%; background: var(--line)"></span><span style="width: 8px; height: 8px; border-radius: 50%; background: var(--line)"></span></div>
+<div style="flex: 1; padding: 12px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px"><div class="sk" style="grid-column: span 3; border-radius: 6px"></div><div class="sk" style="border-radius: 6px"></div><div class="sk" style="border-radius: 6px"></div><div style="border-radius: 6px; background: var(--acc)"></div></div>
+</div>
+<h3 style="margin: 0; font-family: Unbounded, sans-serif; font-size: 22px; font-weight: 700; line-height: 1.2">Webs y herramientas a medida</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--tx2)">Páginas, paneles internos y pequeñas apps con IA integrada, rápidas de lanzar.</p>
+</article>
+</div>
+</section>
+
+<section id="sectores" style="max-width: 1280px; margin: 0 auto; padding: 72px 32px; scroll-margin-top: 80px">
+<h2 class="rv" style="margin: 0 0 12px; font-family: Unbounded, sans-serif; font-size: clamp(32px, 4vw, 56px); font-weight: 700; letter-spacing: -0.02em">Sectores</h2>
+<p class="rv" style="margin: 0 0 32px; max-width: 620px; font-size: 16px; line-height: 1.6; color: var(--tx2)">Donde la IA tiene más impacto: negocios que ya invierten en captar clientes y pierden oportunidades en la atención o en el seguimiento.</p>
+<div class="rv" style="display: flex; flex-wrap: wrap; gap: 12px">
+<span style="display: inline-flex; align-items: center; gap: 10px; padding: 14px 20px; border: 1px solid var(--line); border-radius: 999px; font-size: 16px; font-weight: 500; background: var(--bg2)"><span style="width: 8px; height: 8px; border-radius: 50%; background: var(--acc)"></span>Deporte y clubes</span><span style="display: inline-flex; align-items: center; gap: 10px; padding: 14px 20px; border: 1px solid var(--line); border-radius: 999px; font-size: 16px; font-weight: 500; background: var(--bg2)"><span style="width: 8px; height: 8px; border-radius: 50%; background: var(--acc)"></span>Formación</span><span style="display: inline-flex; align-items: center; gap: 10px; padding: 14px 20px; border: 1px solid var(--line); border-radius: 999px; font-size: 16px; font-weight: 500; background: var(--bg2)"><span style="width: 8px; height: 8px; border-radius: 50%; background: var(--acc)"></span>Fitness</span><span style="display: inline-flex; align-items: center; gap: 10px; padding: 14px 20px; border: 1px solid var(--line); border-radius: 999px; font-size: 16px; font-weight: 500; background: var(--bg2)"><span style="width: 8px; height: 8px; border-radius: 50%; background: var(--acc)"></span>Estética y bienestar</span><span style="display: inline-flex; align-items: center; gap: 10px; padding: 14px 20px; border: 1px solid var(--line); border-radius: 999px; font-size: 16px; font-weight: 500; background: var(--bg2)"><span style="width: 8px; height: 8px; border-radius: 50%; background: var(--acc)"></span>Inmobiliaria</span><span style="display: inline-flex; align-items: center; gap: 10px; padding: 14px 20px; border: 1px solid var(--line); border-radius: 999px; font-size: 16px; font-weight: 500; background: var(--bg2)"><span style="width: 8px; height: 8px; border-radius: 50%; background: var(--acc)"></span>Comercio y servicios</span><span style="display: inline-flex; align-items: center; gap: 10px; padding: 14px 20px; border: 1px solid var(--line); border-radius: 999px; font-size: 16px; font-weight: 500; background: var(--bg2)"><span style="width: 8px; height: 8px; border-radius: 50%; background: var(--acc)"></span>Marcas y e-commerce</span>
+</div>
+</section>
+
+<section id="rumbo" style="max-width: 1280px; margin: 0 auto; padding: 72px 32px; scroll-margin-top: 80px">
+<h2 class="rv" style="margin: 0 0 48px; font-family: Unbounded, sans-serif; font-size: clamp(32px, 4vw, 56px); font-weight: 700; letter-spacing: -0.02em">Cómo trabajamos</h2>
+<div class="rv" style="position: relative; height: 2px; margin: 0 6% 28px; background: var(--line)" aria-hidden="true"><div class="route" style="position: absolute; top: -6px; width: 14px; height: 14px; margin-left: -7px; border-radius: 50%; background: var(--acc); box-shadow: 0 0 16px var(--acc)"></div></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 16px">
+<div class="rv" style="padding: 24px; border-radius: 16px; border: 1px solid var(--line)"><div style="font-family: Unbounded, sans-serif; font-size: 48px; font-weight: 800" class="ol">01</div><h3 style="margin: 12px 0 8px; font-size: 18px">Medimos</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--tx2)">Diagnóstico de tu negocio: dónde se pierde tiempo, dinero o clientes.</p></div>
+<div class="rv" style="padding: 24px; border-radius: 16px; border: 1px solid var(--line)"><div style="font-family: Unbounded, sans-serif; font-size: 48px; font-weight: 800" class="ol">02</div><h3 style="margin: 12px 0 8px; font-size: 18px">Trazamos el rumbo</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--tx2)">Propuesta concreta con IA, alcance y plazos claros.</p></div>
+<div class="rv" style="padding: 24px; border-radius: 16px; border: 1px solid var(--line)"><div style="font-family: Unbounded, sans-serif; font-size: 48px; font-weight: 800" class="ol">03</div><h3 style="margin: 12px 0 8px; font-size: 18px">Piloto</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--tx2)">Lo ponemos en marcha a pequeña escala y medimos resultados.</p></div>
+<div class="rv" style="padding: 24px; border-radius: 16px; border: 1px solid var(--line)"><div style="font-family: Unbounded, sans-serif; font-size: 48px; font-weight: 800" class="ol">04</div><h3 style="margin: 12px 0 8px; font-size: 18px">Avanzamos</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: var(--tx2)">Lo que funciona se escala; lo que no, se corrige.</p></div>
+</div>
+</section>
+
+<section style="max-width: 1280px; margin: 0 auto; padding: 48px 32px">
+<div class="rv" style="display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between; padding: 48px; border-radius: 28px; background: var(--acc); color: var(--bg)">
+<div style="flex: 999 1 520px"><p style="margin: 0 0 12px; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.1em">PROGRAMA PILOTO</p><h2 style="margin: 0; font-family: Unbounded, sans-serif; font-size: clamp(30px, 3.6vw, 48px); font-weight: 800; line-height: 1.05; letter-spacing: -0.02em">Buscamos de 1 a 3 negocios para nuestros primeros pilotos.</h2><p style="margin: 16px 0 0; font-size: 17px; line-height: 1.55">Para empresas que invierten en publicidad y pierden clientes en la atención. Trabajamos en remoto.</p></div>
+<a class="btn" href="#contacto" style="display: inline-flex; align-items: center; min-height: 56px; padding: 0 30px; border-radius: 999px; background: var(--bg); color: var(--light); font-weight: 600; text-decoration: none">Solicitar plaza</a>
+</div>
+</section>
+
+<section style="max-width: 1280px; margin: 0 auto; padding: 72px 32px">
+<h2 class="rv" style="margin: 0 0 40px; font-family: Unbounded, sans-serif; font-size: clamp(32px, 4vw, 56px); font-weight: 700; letter-spacing: -0.02em">Trabajo reciente</h2>
+<div style="border-top: 1px solid var(--line)">
+<div class="rv" style="display: flex; flex-wrap: wrap; gap: 8px 32px; align-items: baseline; padding: 28px 0; border-bottom: 1px solid var(--line)">
+<span style="flex: 0 0 160px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--acc)">DATOS · DEPORTE</span>
+<span style="flex: 999 1 380px; font-family: Unbounded, sans-serif; font-size: clamp(20px, 2.4vw, 30px); font-weight: 700">Dashboard de competición desde actas oficiales</span>
+<span style="flex: 1 1 260px; font-size: 15px; color: var(--tx2)">Datos de 14 partidos auditados y convertidos en un panel interactivo.</span>
+</div><div class="rv" style="display: flex; flex-wrap: wrap; gap: 8px 32px; align-items: baseline; padding: 28px 0; border-bottom: 1px solid var(--line)">
+<span style="flex: 0 0 160px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--acc)">DATOS · API</span>
+<span style="flex: 999 1 380px; font-family: Unbounded, sans-serif; font-size: clamp(20px, 2.4vw, 30px); font-weight: 700">Panel de estadísticas del Mundial 2026</span>
+<span style="flex: 1 1 260px; font-size: 15px; color: var(--tx2)">Dashboard interactivo conectado a una API de datos deportivos.</span>
+</div><div class="rv" style="display: flex; flex-wrap: wrap; gap: 8px 32px; align-items: baseline; padding: 28px 0; border-bottom: 1px solid var(--line)">
+<span style="flex: 0 0 160px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--acc)">CONTENIDO</span>
+<span style="flex: 999 1 380px; font-family: Unbounded, sans-serif; font-size: clamp(20px, 2.4vw, 30px); font-weight: 700">Gestión y automatización de redes de un club</span>
+<span style="flex: 1 1 260px; font-size: 15px; color: var(--tx2)">Calendario, textos y publicación de contenido en Instagram.</span>
+</div>
+</div>
+</section>
+
+<section id="faq" style="max-width: 960px; margin: 0 auto; padding: 72px 32px; scroll-margin-top: 80px">
+<h2 class="rv" style="margin: 0 0 32px; font-family: Unbounded, sans-serif; font-size: clamp(32px, 4vw, 56px); font-weight: 700; letter-spacing: -0.02em">Preguntas frecuentes</h2>
+<div style="border-top: 1px solid var(--line)">
+<details class="fq" style="border-bottom: 1px solid var(--line)" open><summary class="qa">¿Necesito saber de inteligencia artificial?<span class="sg" aria-hidden="true">+</span></summary><p style="margin: 0; padding: 0 12px 22px; font-size: 16px; line-height: 1.65; color: var(--tx2)">No. Tú nos cuentas el problema de tu negocio y nosotros diseñamos, construimos y mantenemos la solución. Te explicamos todo en lenguaje claro.</p></details><details class="fq" style="border-bottom: 1px solid var(--line)"><summary class="qa">¿Con qué herramientas trabajáis?<span class="sg" aria-hidden="true">+</span></summary><p style="margin: 0; padding: 0 12px 22px; font-size: 16px; line-height: 1.65; color: var(--tx2)">Con las que ya usas siempre que sea posible: WhatsApp, Instagram, tu web y tu CRM, conectados con plataformas como Make o n8n y modelos de IA actuales.</p></details><details class="fq" style="border-bottom: 1px solid var(--line)"><summary class="qa">¿Cuánto tarda y cuánto cuesta?<span class="sg" aria-hidden="true">+</span></summary><p style="margin: 0; padding: 0 12px 22px; font-size: 16px; line-height: 1.65; color: var(--tx2)">Depende del alcance. Tras el diagnóstico te enviamos una propuesta con plazos y precio cerrados antes de empezar.</p></details><details class="fq" style="border-bottom: 1px solid var(--line)"><summary class="qa">¿Trabajáis fuera de Canarias?<span class="sg" aria-hidden="true">+</span></summary><p style="margin: 0; padding: 0 12px 22px; font-size: 16px; line-height: 1.65; color: var(--tx2)">Sí. Trabajamos en remoto con negocios de Canarias, la Península y otros países.</p></details>
+</div>
+</section>
+
+<section id="contacto" style="max-width: 1280px; margin: 0 auto; padding: 72px 32px 96px; scroll-margin-top: 80px">
+<div class="rv" style="display: flex; flex-wrap: wrap; gap: 40px; padding: 48px; border-radius: 28px; background: var(--bg2); border: 1px solid var(--line)">
+<div style="flex: 1 1 360px">
+<h2 style="margin: 0; font-family: Unbounded, sans-serif; font-size: clamp(36px, 4.6vw, 64px); font-weight: 800; letter-spacing: -0.03em; line-height: 1">¿Hacia dónde quieres <span style="color: var(--acc)">ir?</span></h2>
+<p style="margin: 20px 0 0; font-size: 17px; line-height: 1.6; color: var(--tx2)">Cuéntanos qué quieres resolver y te enviamos una propuesta.</p>
+<p style="margin: 24px 0 0; font-weight: 600"><a href="#contacto">[EMAIL DE LA AGENCIA]</a></p>
+</div>
+<div style="flex: 999 1 460px; min-width: 0">
+<form id="form" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="s-nombre" style="font-size: 14px; font-weight: 600">Nombre</label><input id="s-nombre" class="fld" type="text" required="required" autocomplete="name"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="s-email" style="font-size: 14px; font-weight: 600">Email</label><input id="s-email" class="fld" type="email" required="required" autocomplete="email"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="s-empresa" style="font-size: 14px; font-weight: 600">Empresa <span style="font-weight: 400; color: var(--tx3)">(opcional)</span></label><input id="s-empresa" class="fld" type="text" autocomplete="organization"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="s-area" style="font-size: 14px; font-weight: 600">¿Qué necesitas?</label><select id="s-area" class="fld"><option>Agente IA / atención</option><option>Captación y leads</option><option>Automatización</option><option>Contenido con IA</option><option>Datos y análisis</option><option>Web o herramienta</option><option>Aún no lo sé</option></select></div>
+<div style="grid-column: 1 / -1; display: flex; flex-direction: column; gap: 6px"><label for="s-msg" style="font-size: 14px; font-weight: 600">Cuéntanos</label><textarea id="s-msg" class="fld" rows="4" style="resize: vertical"></textarea></div>
+<div style="grid-column: 1 / -1"><button type="submit" class="btn" style="min-height: 52px; padding: 0 30px; border: none; border-radius: 999px; background: var(--acc); color: var(--bg); font: inherit; font-weight: 600; cursor: pointer">Enviar</button></div>
+</form>
+<div id="ok" role="status" hidden style="min-height: 260px; display: flex; flex-direction: column; justify-content: center; gap: 12px"><p style="margin: 0; font-family: Unbounded, sans-serif; font-size: 36px; font-weight: 800">¡Recibido!</p><p style="margin: 0; color: var(--tx2)">Te respondemos con una primera idea en breve.</p><button type="button" id="again" style="align-self: flex-start; min-height: 44px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--line); background: transparent; color: var(--light); font: inherit; cursor: pointer">Enviar otro</button></div>
+</div>
+</div>
+</section>
+
+<footer style="border-top: 1px solid var(--line)">
+<div style="max-width: 1280px; margin: 0 auto; padding: 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; font-size: 13px; color: var(--tx3)">
+<span style="display: flex; align-items: center; gap: 10px"><svg width="22" height="22" viewBox="0 0 100 100" aria-hidden="true"><path class="lg" d="M14 86 L74 86 A60 60 0 0 0 44 34.04 Z" fill="none" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" style="stroke: var(--acc)"></path></svg>© 2026 Sextante · Agencia de IA</span>
+<span>Mide. Orienta. Avanza.</span>
+</div>
+</footer>
+</div>
+</div>
+<aside class="demo" id="demo" aria-label="Panel de prueba de paletas">
+<h2><span>Prueba de marca <span class="tag">DEMO</span></span><button type="button" class="x" id="demoMin" aria-expanded="true" aria-label="Plegar panel">−</button></h2>
+<div class="body">
+<p class="lbl">PALETA</p>
+<div class="grid" id="pals"></div>
+<p class="lbl">LOGO</p>
+<div class="grid" style="grid-template-columns:repeat(2,minmax(0,1fr))" id="logos"></div>
+</div>
+</aside>
+<script>
+{
+  const words=[...document.querySelectorAll('.wd')];
+  const reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let w=0;
+  if(!reduce&&words.length){setInterval(()=>{words[w].classList.remove('on');w=(w+1)%words.length;words[w].classList.add('on')},2400)}
+  const spot=document.getElementById('spot');let raf=0;
+  document.addEventListener('mousemove',e=>{const x=e.clientX,y=e.clientY;cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{spot.style.background='radial-gradient(520px circle at '+x+'px '+y+'px, color-mix(in srgb, var(--acc2) 14%, transparent), transparent 60%)'})});
+  const form=document.getElementById('form'),ok=document.getElementById('ok'),again=document.getElementById('again');
+  form.addEventListener('submit',e=>{e.preventDefault();form.hidden=true;form.style.display='none';ok.hidden=false});
+  again.addEventListener('click',()=>{form.reset();form.style.display='';form.hidden=false;ok.hidden=true});
+  const P=[['Señal','#07080B','#C8F25A','#6B4FE0'],['Abismo y coral','#061522','#2DD4BF','#FF6B4A'],['Tinta y cobre','#111318','#D98E4F','#5B6472'],['Navegación','#0A1F44','#5B9BFF','#FFB020'],['Grafito y naranja','#121212','#FF5A1F','#8A8F98'],['Bosque digital','#0B1F17','#7CF5C1','#B9A6FF']];
+  const L=[['A · Arco 60°','M14 86 L74 86 A60 60 0 0 0 44 34.04 Z',10,58,11],['C · Monograma S','M72 24 A26 26 0 1 0 50 50 A26 26 0 1 1 28 76',13,84,12]];
+  const root=document.getElementById('root'),pals=document.getElementById('pals'),logos=document.getElementById('logos');
+  pals.innerHTML=P.map((p,i)=>'<button type="button" data-i="'+i+'" aria-pressed="'+(i===0)+'"><span class="dots"><i style="background:'+p[1]+'"></i><i style="background:'+p[2]+'"></i><i style="background:'+p[3]+'"></i></span>'+p[0]+'</button>').join('');
+  logos.innerHTML=L.map((l,i)=>'<button type="button" data-i="'+i+'" aria-pressed="'+(i===0)+'">'+l[0]+'</button>').join('');
+  pals.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;P.forEach((_,j)=>root.classList.remove('p'+j));root.classList.add('p'+i);document.body.style.background=P[i][1];pals.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+  logos.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const l=L[+b.dataset.i];document.querySelectorAll('.lg').forEach(x=>{x.setAttribute('d',l[1]);x.setAttribute('stroke-width',l[2])});document.querySelectorAll('.lgs').forEach(x=>{x.setAttribute('cx',l[3]);x.setAttribute('cy',l[4])});logos.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+  const demo=document.getElementById('demo'),mn=document.getElementById('demoMin');
+  root.appendChild(demo);
+  mn.addEventListener('click',()=>{const m=demo.classList.toggle('min');mn.textContent=m?'+':'−';mn.setAttribute('aria-expanded',!m);mn.setAttribute('aria-label',m?'Desplegar panel':'Plegar panel')});
+}
+</script>
+</body>
+</html>
